@@ -1,0 +1,8 @@
+services:
+  app:
+    image: ghcr.io/static-web-server/static-web-server:3.0.0-beta.2
+    ports:
+      - "8080"
+    volumes:
+      - ./app-data:/public
+    restart: unless-stopped
