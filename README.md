@@ -7,3 +7,5 @@ Offline-prepared dual-architecture materials for `linux/amd64` and `linux/arm64`
 - Container port: 8080
 - Real NAS evidence: `publish/extra100-static-web-server-runtime-20261203.json`
 - Submission status: offline_only_not_submitted
+- App IDs: `static-web-server-extra-tnas`, `static-web-server-extra-tnas-arm64`
+- Package version: `1.0.1`
